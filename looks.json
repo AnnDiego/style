@@ -77,6 +77,16 @@
           "href": "https://oldnavy.gap.com/browse/product.do?pid=11843960120004"
         },
         {
+          "label": "Jewel-button cardigan",
+          "name": "Old Navy Jeweled Button Cardigan, Charcoal Heather",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182275012"
+        },
+        {
+          "label": "Jewel-button cardigan, plus-size alternate",
+          "name": "Old Navy Shine V-Neck Cropped Cardigan, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182259012"
+        },
+        {
           "label": "Velour lounge top",
           "name": "Old Navy Velour Lounge Top, Neptune",
           "href": "https://oldnavy.gap.com/browse/product.do?pid=11836760220005"
@@ -95,6 +105,31 @@
           "label": "Velour lounge set, wine red alternate",
           "name": "Tycorwd Plus Size Two-Piece Velour Sweatsuit, Wine Red",
           "href": "https://www.amazon.com/dp/B0FJDNTNH1"
+        },
+        {
+          "label": "Black satin wide-leg pull-on",
+          "name": "J.Jill Pure Jill Wide-Leg Satin Pant, Black",
+          "href": "https://www.jjill.com/product/pure-jill-wide-leg-satin-pant-362841s?color=780"
+        },
+        {
+          "label": "Soft black knit wide-leg pull-on, budget",
+          "name": "Old Navy High-Waisted PowerChill Fold-Over Wide-Leg Pants, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=893578002"
+        },
+        {
+          "label": "Soft black knit wide-leg pull-on, ponte",
+          "name": "J.Jill Ponte Wide-Leg Pant, Black",
+          "href": "https://www.jjill.com/product/ponte-wide-leg-pant-353843780xlt"
+        },
+        {
+          "label": "Black crew tee",
+          "name": "Old Navy EveryWear Crew-Neck T-Shirt, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=544338002"
+        },
+        {
+          "label": "Striped tee, stand-in",
+          "name": "Old Navy Loose Short-Sleeve Striped Top, Blue Stripe",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=908826002"
         }
       ]
     },
@@ -104,6 +139,51 @@
       "sketch": "pendant.svg",
       "alt": "Pendant sketch",
       "links": [
+        {
+          "label": "Small sentimental pendant, budget",
+          "name": "Ragtrader Vintage Cameo Lady Necklace",
+          "href": "https://ragtradervintage.com/products/cameo-lady-necklace"
+        },
+        {
+          "label": "Small sentimental pendant, minimalist",
+          "name": "Nickel & Suede Gold Organic Pendant Cord Necklace",
+          "href": "https://nickelandsuede.com/products/gold-pendant-cord-necklace"
+        },
+        {
+          "label": "Small sentimental pendant, mid",
+          "name": "1928 Jewelry Oval Victorian Lady Silhouette Cameo and Teardrop Pearl Pendant Necklace",
+          "href": "https://www.1928.com/products/oval-victorian-lady-silhouette-cameo-teardrop-pearl-pendant-necklace-15-3-extension"
+        },
+        {
+          "label": "Tartan knot headband",
+          "name": "Bella Headbands Stewart Tartan Plaid Headbands, Top Knot",
+          "href": "https://www.bellaheadbands.com/product-page/classic-stewart-red-tartan-plaid-or-ivory-tartan-headbands-and-top-knots"
+        },
+        {
+          "label": "Pearl claw clip",
+          "name": "Adorlae Pearl Flower Embellished Claw Clip",
+          "href": "https://adorlae.com/products/pearl-flower-embellished-claw-clip"
+        },
+        {
+          "label": "Pearl claw clip, alternate",
+          "name": "Fitinyhair Large Faux Pearl Cellulose Acetate Claw Clip",
+          "href": "https://fitinyhair.com/products/large-faux-pearl-cellulose-acetate-claw-clip"
+        },
+        {
+          "label": "Pearl claw clip, cream",
+          "name": "Fitinyhair Faux Pearl Acetate Claw Clip",
+          "href": "https://fitinyhair.com/products/faux-pearl-acetate-claw-clip"
+        },
+        {
+          "label": "Satin scrunchies",
+          "name": "Kitsch Holiday Ruched Satin Scrunchies 7pc Set",
+          "href": "https://mykitsch.com/products/holiday-ruched-satin-scrunchies-7pc-set"
+        },
+        {
+          "label": "Satin scrunchies, alternate",
+          "name": "Kitsch Red & Gold Holiday Scrunchies 3pc Set",
+          "href": "https://mykitsch.com/products/holiday-scrunchies-3pc-set-multi-color"
+        },
         {
           "label": "Metallic crossbody",
           "name": "Nickel & Suede Verona Belt Bag, Silver",
@@ -118,6 +198,16 @@
           "label": "Metallic crossbody, casual",
           "name": "Old Navy Active Puffer Crossbody, Silver",
           "href": "https://oldnavy.gap.com/browse/product.do?pid=11834770420000"
+        },
+        {
+          "label": "Black Verona belt bag",
+          "name": "Nickel & Suede Black Verona Leather Belt Bag",
+          "href": "https://nickelandsuede.com/products/black-verona-belt-bag"
+        },
+        {
+          "label": "Leopard bag strap",
+          "name": "Rothy's The Crossbody Strap, Desert Cat",
+          "href": "https://rothys.com/products/crossbody-bag-strap-desert-cat"
         },
         {
           "label": "Evening clutch, faux fur",
@@ -376,6 +466,41 @@
           "label": "Satin lace cami",
           "name": "Old Navy x Altuzarra Satin Lace Cami, Raisin Arizona",
           "href": "https://oldnavy.gap.com/browse/product.do?pid=1184430002"
+        },
+        {
+          "label": "Red satin cami, budget stand-in",
+          "name": "Old Navy x Altuzarra Satin Lace Cami, Red",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184430002"
+        },
+        {
+          "label": "Red satin cami, stand-in",
+          "name": "Quince Washable Stretch Silk V-Neck Cami, Clay Red",
+          "href": "https://www.quince.com/women/silk-v-neck-cami?color=clay-red"
+        },
+        {
+          "label": "Ivory open cardigan, stand-in",
+          "name": "Old Navy Longline Open-Front Wrap, Howlite",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=900246002"
+        },
+        {
+          "label": "Black Chelsea ankle boots",
+          "name": "Old Navy Chelsea Boots, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=909457002"
+        },
+        {
+          "label": "Small sentimental pendant, budget",
+          "name": "Ragtrader Vintage Cameo Lady Necklace",
+          "href": "https://ragtradervintage.com/products/cameo-lady-necklace"
+        },
+        {
+          "label": "Small sentimental pendant, minimalist",
+          "name": "Nickel & Suede Gold Organic Pendant Cord Necklace",
+          "href": "https://nickelandsuede.com/products/gold-pendant-cord-necklace"
+        },
+        {
+          "label": "Small sentimental pendant, mid",
+          "name": "1928 Jewelry Oval Victorian Lady Silhouette Cameo and Teardrop Pearl Pendant Necklace",
+          "href": "https://www.1928.com/products/oval-victorian-lady-silhouette-cameo-teardrop-pearl-pendant-necklace-15-3-extension"
         }
       ]
     },
@@ -426,6 +551,16 @@
           "label": "Knit jersey pajama set",
           "name": "Old Navy Sunday Sleep Knit Jersey Pant Set, Arctic Depth",
           "href": "https://oldnavy.gap.com/browse/product.do?pid=422082312"
+        },
+        {
+          "label": "Black crew tee",
+          "name": "Old Navy EveryWear Crew-Neck T-Shirt, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=544338002"
+        },
+        {
+          "label": "Striped tee, stand-in",
+          "name": "Old Navy Loose Short-Sleeve Striped Top, Blue Stripe",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=908826002"
         }
       ]
     }
