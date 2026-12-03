@@ -128,11 +128,21 @@
         },
         {
           "label": "Black faux-leather leggings",
+          "name": "SPANXshape Faux Leather Leggings, Black",
+          "href": "https://www.spanx.com/products/spanxshape-faux-leather-leggings-black"
+        },
+        {
+          "label": "Black velour leggings, budget",
+          "name": "Old Navy High-Waisted Velour Leggings, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1183895012"
+        },
+        {
+          "label": "Black faux-leather leggings, alternate",
           "name": "Commando Faux Leather Legging, Black",
           "href": "https://www.wearcommando.com/products/womens-faux-leather-legging-with-perfect-control"
         },
         {
-          "label": "Black faux-leather leggings, budget",
+          "label": "Black faux-leather leggings, ponte alternate",
           "name": "Roaman's Faux Leather Legging, Black",
           "href": "https://www.roamans.com/products/faux-leather-legging/1008254.html"
         },
@@ -518,19 +528,39 @@
           "href": "https://oldnavy.gap.com/browse/product.do?pid=900246002"
         },
         {
+          "label": "Longer layer over leggings, chiffon",
+          "name": "Old Navy Chiffon Sheer Button-Down Shirt, Emberglow",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=886795062"
+        },
+        {
+          "label": "Longer layer over leggings, satin",
+          "name": "Old Navy Satin Button-Down Shirt, Cherry Bark",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184380002"
+        },
+        {
           "label": "Black faux-leather leggings",
+          "name": "SPANXshape Faux Leather Leggings, Black",
+          "href": "https://www.spanx.com/products/spanxshape-faux-leather-leggings-black"
+        },
+        {
+          "label": "Black velour leggings, budget",
+          "name": "Old Navy High-Waisted Velour Leggings, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1183895012"
+        },
+        {
+          "label": "Black faux-leather leggings, alternate",
           "name": "Commando Faux Leather Legging, Black",
           "href": "https://www.wearcommando.com/products/womens-faux-leather-legging-with-perfect-control"
         },
         {
-          "label": "Black faux-leather leggings, budget",
+          "label": "Black faux-leather leggings, ponte alternate",
           "name": "Roaman's Faux Leather Legging, Black",
           "href": "https://www.roamans.com/products/faux-leather-legging/1008254.html"
         },
         {
-          "label": "Black Chelsea ankle boots",
-          "name": "Old Navy Chelsea Boots, Black Jack",
-          "href": "https://oldnavy.gap.com/browse/product.do?pid=909457002"
+          "label": "Black low-heel bootie",
+          "name": "Old Navy Low-Heel Booties, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=905581002"
         },
         {
           "label": "Small sentimental pendant, budget",
