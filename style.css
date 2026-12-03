@@ -103,6 +103,19 @@ p { margin: 0 0 0.7em; }
   max-width: 34rem;
   margin: 0 auto 1.1rem;
 }
+.brand-marks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0.85rem 0 0;
+}
+.brand-marks img {
+  width: 2.85rem;
+  height: 2.85rem;
+  display: block;
+}
+
 .swatches { display: flex; gap: 0.7rem 0.85rem; align-items: flex-start; justify-content: flex-start; flex-wrap: wrap; margin: 0.55rem 0 0.95rem; }
 .sw { width: 3.05rem; text-align: center; }
 .chip {
@@ -327,6 +340,8 @@ footer .url a { color: var(--soft); border-color: rgba(138, 122, 112, 0.4); }
   .team-grid, .download, .stub { grid-template-columns: 1fr; }
   .download .btn { justify-self: start; white-space: normal; text-align: center; }
   .hero { padding-top: 1.6rem; }
+  .brand-marks { gap: 0.55rem; margin-top: 0.7rem; }
+  .brand-marks img { width: 2.4rem; height: 2.4rem; }
   .wrap, .top-inner { width: min(880px, calc(100% - 1.4rem)); }
   .look-tile h3 { font-size: 1.15rem; min-height: 2.6em; }
   .sketch-wrap { width: 5.8rem; height: 5.8rem; }
