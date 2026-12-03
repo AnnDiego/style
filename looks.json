@@ -1,0 +1,61 @@
+{
+  "looks": [
+    {
+      "slug": "hero-pieces",
+      "title": "Hero pieces",
+      "sketch": "sparkle_sweater.svg",
+      "alt": "Sparkle crew sweater sketch",
+      "links": []
+    },
+    {
+      "slug": "accessories",
+      "title": "Accessories",
+      "sketch": "pendant.svg",
+      "alt": "Pendant sketch",
+      "links": []
+    },
+    {
+      "slug": "tree-shopping",
+      "title": "Tree shopping",
+      "sketch": "flannel.svg",
+      "alt": "Flannel layer sketch",
+      "links": []
+    },
+    {
+      "slug": "mall-run",
+      "title": "Mall run",
+      "sketch": "graphic_sweatshirt.svg",
+      "alt": "Quirky holiday sweatshirt sketch",
+      "links": []
+    },
+    {
+      "slug": "corporate-nye",
+      "title": "Corporate party, evening out or NYE",
+      "card_title": "Corporate / NYE",
+      "sketch": "satin_maxi.svg",
+      "alt": "Satin maxi sketch",
+      "links": []
+    },
+    {
+      "slug": "date-night",
+      "title": "Date night",
+      "sketch": "long_cardigan.svg",
+      "alt": "Open cardigan sketch",
+      "links": [
+        {
+          "label": "Satin lace cami",
+          "name": "Old Navy x Altuzarra Satin Lace Cami, Raisin Arizona",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184430002"
+        }
+      ]
+    },
+    {
+      "slug": "other",
+      "title": "Other",
+      "blurb": "Staples, fun finds and similar pieces that are not full outfits.",
+      "sketch": "tee.svg",
+      "alt": "Crew tee sketch",
+      "links": []
+    }
+  ]
+}

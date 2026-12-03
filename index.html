@@ -5,16 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>AnnDiegoStyle Style System</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style/style.css">
+  <script>
+    (function () {
+      var slugs = ["hero-pieces", "accessories", "tree-shopping", "mall-run", "corporate-nye", "date-night", "other"];
+      function go() {
+        var id = (location.hash || "").replace(/^#/, "");
+        if (slugs.indexOf(id) !== -1) {
+          location.replace("/style/" + id + "/");
+        }
+      }
+      go();
+      window.addEventListener("hashchange", go);
+    })();
+  </script>
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
-      <a class="brand" href="#top">AnnDiegoStyle <span>style</span></a>
+      <a class="brand" href="/style/">AnnDiegoStyle <span>style</span></a>
       <nav>
-        <a href="#team">Style Team</a>
-        <a href="#capsule">Capsule</a>
-        <a href="#shop">Shop</a>
+        <a href="/style/#team">Style Team</a>
+        <a href="/style/#capsule">Capsule</a>
+        <a href="/style/#shop">Shop</a>
       </nav>
     </div>
   </header>
@@ -76,80 +89,58 @@
       <div class="shop-head">
         <h2>Shop the Holiday Capsule</h2>
         <div class="rule"></div>
+        <p class="section-intro">Open a look to see the shop links.</p>
       </div>
 
-      <aside class="sticker-note">
-        <div class="callout-h">Where an Instagram Story sticker lands</div>
-        <p>A Story link sticker can point to one look, for example the Date night section below.</p>
-      </aside>
-
-      <nav class="jumps" aria-label="Capsule look anchors">
-        <a href="#hero-pieces">Hero pieces</a>
-        <a href="#accessories">Accessories</a>
-        <a href="#tree-shopping">Tree shopping</a>
-        <a href="#mall-run">Mall run</a>
-        <a href="#corporate-nye">Corporate / NYE</a>
-        <a href="#date-night">Date night</a>
-      </nav>
-
       <div class="looks">
-        <article id="hero-pieces" class="look">
+        <a class="look-tile" href="/style/hero-pieces/">
           <div class="sketch-wrap">
-            <img src="img/sketches/sparkle_sweater.svg" alt="Sparkle crew sweater sketch">
+            <img src="/style/img/sketches/sparkle_sweater.svg" alt="Sparkle crew sweater sketch">
           </div>
           <h3>Hero pieces</h3>
-          <p class="coming">Shop links coming soon.</p>
-          <p class="nudge"><a href="#capsule">Get the full capsule</a> for the complete look.</p>
-        </article>
+        </a>
 
-        <article id="accessories" class="look">
+        <a class="look-tile" href="/style/accessories/">
           <div class="sketch-wrap">
-            <img src="img/sketches/pendant.svg" alt="Pendant sketch">
+            <img src="/style/img/sketches/pendant.svg" alt="Pendant sketch">
           </div>
           <h3>Accessories</h3>
-          <p class="coming">Shop links coming soon.</p>
-          <p class="nudge"><a href="#capsule">Get the full capsule</a> for the complete look.</p>
-        </article>
+        </a>
 
-        <article id="tree-shopping" class="look">
+        <a class="look-tile" href="/style/tree-shopping/">
           <div class="sketch-wrap">
-            <img src="img/sketches/flannel.svg" alt="Flannel layer sketch">
+            <img src="/style/img/sketches/flannel.svg" alt="Flannel layer sketch">
           </div>
           <h3>Tree shopping</h3>
-          <p class="coming">Shop links coming soon.</p>
-          <p class="nudge"><a href="#capsule">Get the full capsule</a> for the complete look.</p>
-        </article>
+        </a>
 
-        <article id="mall-run" class="look">
+        <a class="look-tile" href="/style/mall-run/">
           <div class="sketch-wrap">
-            <img src="img/sketches/graphic_sweatshirt.svg" alt="Quirky holiday sweatshirt sketch">
+            <img src="/style/img/sketches/graphic_sweatshirt.svg" alt="Quirky holiday sweatshirt sketch">
           </div>
           <h3>Mall run</h3>
-          <p class="coming">Shop links coming soon.</p>
-          <p class="nudge"><a href="#capsule">Get the full capsule</a> for the complete look.</p>
-        </article>
+        </a>
 
-        <article id="corporate-nye" class="look">
+        <a class="look-tile" href="/style/corporate-nye/">
           <div class="sketch-wrap">
-            <img src="img/sketches/satin_maxi.svg" alt="Satin maxi sketch">
+            <img src="/style/img/sketches/satin_maxi.svg" alt="Satin maxi sketch">
           </div>
-          <h3>Corporate party, evening out or NYE</h3>
-          <p class="coming">Shop links coming soon.</p>
-          <p class="nudge"><a href="#capsule">Get the full capsule</a> for the complete look.</p>
-        </article>
+          <h3>Corporate / NYE</h3>
+        </a>
 
-        <article id="date-night" class="look">
+        <a class="look-tile" href="/style/date-night/">
           <div class="sketch-wrap">
-            <img src="img/sketches/long_cardigan.svg" alt="Open cardigan sketch">
+            <img src="/style/img/sketches/long_cardigan.svg" alt="Open cardigan sketch">
           </div>
           <h3>Date night</h3>
-          <p class="shop-this">Shop this look</p>
-          <ul class="alts">
-            <li>
-              <a href="https://oldnavy.gap.com/browse/product.do?pid=1184430002">Old Navy x Altuzarra Satin Lace Cami, Raisin Arizona</a>
-            </li>
-          </ul>
-        </article>
+        </a>
+
+        <a class="look-tile" href="/style/other/">
+          <div class="sketch-wrap">
+            <img src="/style/img/sketches/tee.svg" alt="Crew tee sketch">
+          </div>
+          <h3>Other</h3>
+        </a>
       </div>
     </section>
   </main>
@@ -157,6 +148,7 @@
   <footer>
     <div class="wrap">
       <p class="credit">Made by AnnDiegoStyle (@anndiegostyle)</p>
+      <p class="copyright">© 2026 AnnDiegoStyle. All rights reserved.</p>
       <p class="ig">
         <a href="https://www.instagram.com/anndiegostyle/">@anndiegostyle</a>
         <span class="url"><a href="https://www.instagram.com/anndiegostyle/">instagram.com/anndiegostyle</a></span>
