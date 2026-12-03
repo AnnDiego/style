@@ -142,13 +142,13 @@ def write_home() -> None:
     <section class="hero wrap">
       <p class="eyebrow">a sketchbook lookbook</p>
       <h1>The AnnDiegoStyle<br>Style System</h1>
-      <p class="lede">Capsules, free style bots, and shoppable boards. Start with what is already in the closet, then shop only the real gaps.</p>
-      <p>AnnDiegoStyle (<a href="https://www.instagram.com/anndiegostyle/">@anndiegostyle</a>) is the Instagram face.</p>
       <div class="brand-marks" aria-hidden="true">
         <img src="/style/img/sketches/heart.svg" alt="" width="40" height="40" style="width:40px;height:40px">
         <img src="/style/img/sketches/rain-cloud.svg" alt="" width="40" height="40" style="width:40px;height:40px">
         <img src="/style/img/sketches/butterfly.svg" alt="" width="40" height="40" style="width:40px;height:40px">
       </div>
+      <p class="lede">Capsules, free style bots, and shoppable boards. Start with what is already in the closet, then shop only the real gaps.</p>
+      <p>AnnDiegoStyle (<a href="https://www.instagram.com/anndiegostyle/">@anndiegostyle</a>) is the Instagram face.</p>
     </section>
 
     <section id="team" class="wrap">
