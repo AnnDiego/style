@@ -182,7 +182,10 @@ def write_home() -> None:
           <p>A style brief for December. The PDF is for reading. Attach holiday-2026-capsule.md (included in the download) to Zoe's chat and say to use it as the Holiday 2026 Capsule brief.</p>
           <p class="fine">This is a capsule, not a calendar. Mix these pieces around your own days, plans and weather, right from your closet.</p>
         </div>
-        <a class="btn" href="https://payhip.com/b/Dcm1V">Download — free / pay what you want</a>
+        <div>
+          <a class="btn" href="https://payhip.com/b/Dcm1V">Download — free / pay what you want</a>
+          <p class="fine" style="margin-top:0.45rem">Holiday 2026 launch: pay what you wish this season.</p>
+        </div>
       </article>
     </section>
 
