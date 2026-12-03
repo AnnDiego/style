@@ -62,7 +62,7 @@ def head(title: str, extra: str = "") -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>{esc(title)}</title>
-  <link rel="stylesheet" href="{BASE}/style.css">
+  <link rel="stylesheet" href="{BASE}/style.css?v=4">
 {extra}</head>
 """
 
@@ -122,11 +122,13 @@ def shop_block(look: dict) -> str:
             <a href="{href}">{name}</a>
           </li>"""
             )
+        heading = esc(look.get("shop_heading") or "Shop this look")
         return (
-            '      <p class="shop-this">Shop this look</p>\n'
+            f'      <p class="shop-this">{heading}</p>\n'
             '      <ul class="shop-list">\n'
             + "\n".join(items)
-            + "\n      </ul>"
+            + "\n      </ul>\n"
+            '      <p class="shop-note">Prices and stock change fast.</p>'
         )
     return (
         '      <p class="coming">Shop links coming soon.</p>\n'

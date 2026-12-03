@@ -5,28 +5,297 @@
       "title": "Hero pieces",
       "sketch": "sparkle_sweater.svg",
       "alt": "Sparkle crew sweater sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Sparkle crew sweater",
+          "name": "Old Navy Oversized Shine Crew-Neck, Rose Dawn",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258022"
+        },
+        {
+          "label": "Sparkle crew sweater, black alternate",
+          "name": "Old Navy Oversized Shine Crew-Neck, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258032"
+        },
+        {
+          "label": "Sparkle crew sweater, Silver Shine",
+          "name": "Old Navy Oversized Shine Crew-Neck, Silver Shine (skip next to the pewter maxi)",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258002"
+        },
+        {
+          "label": "Pewter satin maxi",
+          "name": "Old Navy Satin Maxi, Shooting Star (pewter)",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690220004"
+        },
+        {
+          "label": "Pewter satin maxi, warm red alternate",
+          "name": "Old Navy Satin Maxi, Emberglow",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690320004"
+        },
+        {
+          "label": "Pewter satin maxi, black alternate",
+          "name": "Old Navy Satin Maxi, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690120004"
+        },
+        {
+          "label": "Black bow slingback flats",
+          "name": "Target BERNESS Point-Toe Slingback Flats with Oversize Bow, Black",
+          "href": "https://www.target.com/p/berness-women-s-cinnamon-point-toe-slingback-flats-with-oversize-bow-black-7/-/A-1004069462"
+        },
+        {
+          "label": "Red tartan flannel",
+          "name": "Old Navy Plaid Flannel Topper, Red Plaid",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184094002"
+        },
+        {
+          "label": "Red tartan flannel, Green/Blue Plaid",
+          "name": "Old Navy Plaid Flannel Topper, Green/Blue Plaid",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184094032"
+        },
+        {
+          "label": "Red tartan flannel, Black Check",
+          "name": "Old Navy Plaid Flannel Topper, Black Check",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9074840320004"
+        },
+        {
+          "label": "Quirky holiday sweatshirt",
+          "name": "Old Navy SoComfy Oversized Raglan Sweatshirt, Amaryllis",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=910709042"
+        },
+        {
+          "label": "Soft puff-sleeve sweatshirt",
+          "name": "Old Navy Puff-Sleeve Sweatshirt, Rose Dawn",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9112400120005"
+        },
+        {
+          "label": "Soft puff-sleeve sweatshirt, black alternate",
+          "name": "Old Navy Puff-Sleeve Sweatshirt, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9112400020005"
+        },
+        {
+          "label": "Red ruffle-neck blouse",
+          "name": "Old Navy Ruffle-Neck Blouse, Scotty Red",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11843960120004"
+        },
+        {
+          "label": "Velour lounge top",
+          "name": "Old Navy Velour Lounge Top, Neptune",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11836760220005"
+        },
+        {
+          "label": "Velour lounge top, gray alternate",
+          "name": "Old Navy Velour Lounge Top, Gray",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11836760020005"
+        },
+        {
+          "label": "Velour lounge set, plus-size alternate",
+          "name": "Woman Within 2-Piece Velour Hoodie Set, Plush Blue",
+          "href": "https://www.womanwithin.com/products/2-piece-velour-hoodie-set/1022465.html"
+        },
+        {
+          "label": "Velour lounge set, wine red alternate",
+          "name": "Tycorwd Plus Size Two-Piece Velour Sweatsuit, Wine Red",
+          "href": "https://www.amazon.com/dp/B0FJDNTNH1"
+        }
+      ]
     },
     {
       "slug": "accessories",
       "title": "Accessories",
       "sketch": "pendant.svg",
       "alt": "Pendant sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Metallic crossbody",
+          "name": "Nickel & Suede Verona Belt Bag, Silver",
+          "href": "https://nickelandsuede.com/products/verona-belt-bag-in-silver"
+        },
+        {
+          "label": "Metallic crossbody, budget",
+          "name": "Old Navy Small Metallic Bucket Bag, Silver",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11834890020000"
+        },
+        {
+          "label": "Metallic crossbody, casual",
+          "name": "Old Navy Active Puffer Crossbody, Silver",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11834770420000"
+        },
+        {
+          "label": "Evening clutch, faux fur",
+          "name": "ASOS DESIGN Faux Fur Astrakhan Large Frame Clutch, Black",
+          "href": "https://www.asos.com/us/asos-design/asos-design-faux-fur-astrakhan-large-frame-clutch-bag-in-black/prd/210993959"
+        },
+        {
+          "label": "Evening clutch, faux fur alternate",
+          "name": "Macy's Sunwin Sophia Faux Fur Clutch, Midnight",
+          "href": "https://www.macys.com/shop/product/sunwin-sophia-evening-small-clutch-handbag?ID=27804483&swatchColor=Midnight"
+        },
+        {
+          "label": "Evening clutch, budget, not fur",
+          "name": "Old Navy x Altuzarra Vegan Leather Drawstring Baguette Bag, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11844580020000"
+        },
+        {
+          "label": "Evening clutch, light faux fur",
+          "name": "Target A New Day Faux Fur Asymmetrical Kiss Lock Clutch, Cream",
+          "href": "https://www.target.com/p/faux-fur-asymmetrical-kiss-lock-clutch-a-new-day-8482-cream/-/A-1009864035"
+        },
+        {
+          "label": "Evening clutch, sleek black",
+          "name": "Target A New Day Faux Suede Asymmetrical Kiss Lock Clutch, Black",
+          "href": "https://www.target.com/p/faux-suede-asymmetrical-kiss-lock-clutch-a-new-day-8482-black/-/A-95098086"
+        },
+        {
+          "label": "Burgundy crossbody",
+          "name": "Quince Premium Calfskin Leather Gemma Crossbody, Burgundy",
+          "href": "https://www.quince.com/women/leather/leather-crossbody-bag?color=burgundy"
+        },
+        {
+          "label": "Burgundy crossbody, black alternate",
+          "name": "Quince Premium Calfskin Leather Gemma Crossbody, Black",
+          "href": "https://www.quince.com/women/leather/leather-crossbody-bag?color=black"
+        },
+        {
+          "label": "Burgundy crossbody, budget",
+          "name": "Old Navy Convertible Carrie Crossbody Bag, Reddy Or Not",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=806191072"
+        },
+        {
+          "label": "Taupe faux-fur crossbody",
+          "name": "Old Navy Small Faux-Fur Bucket Bag, Brown Animal",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1188172002"
+        },
+        {
+          "label": "Black flat Mary Jane",
+          "name": "Old Navy Mary Jane Ballet Flats, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=889970022"
+        },
+        {
+          "label": "Black flat Mary Jane, splurge",
+          "name": "Rothy's Max Square Mary Jane, Black",
+          "href": "https://rothys.com/products/square-toe-mary-jane-black"
+        },
+        {
+          "label": "Black flat Mary Jane, mid",
+          "name": "Rothy's The Square Mary Jane, Black",
+          "href": "https://rothys.com/products/the-square-mary-jane-black"
+        },
+        {
+          "label": "Black flat Mary Jane, mid alternate",
+          "name": "Rothy's The Cruiser Mary Jane, Black",
+          "href": "https://rothys.com/products/womens-cruiser-mary-jane-black"
+        }
+      ]
     },
     {
       "slug": "tree-shopping",
       "title": "Tree shopping",
       "sketch": "flannel.svg",
       "alt": "Flannel layer sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Red tartan flannel",
+          "name": "Old Navy Plaid Flannel Topper, Red Plaid",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184094002"
+        },
+        {
+          "label": "Red tartan flannel, Green/Blue Plaid",
+          "name": "Old Navy Plaid Flannel Topper, Green/Blue Plaid",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1184094032"
+        },
+        {
+          "label": "Red tartan flannel, Black Check",
+          "name": "Old Navy Plaid Flannel Topper, Black Check",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9074840320004"
+        },
+        {
+          "label": "Plain white tee",
+          "name": "Old Navy EveryWear Crew-Neck Tee, Calla Lily White",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=544338092"
+        },
+        {
+          "label": "Mid-blue jeans",
+          "name": "Old Navy High-Waisted Wow Barrel-Leg Ankle Jeans, Light Wash",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=860663002"
+        },
+        {
+          "label": "Mid-blue jeans, Summer wash",
+          "name": "Old Navy High-Waisted Wow Barrel-Leg Ankle Jeans, Summer Wash",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=860665002"
+        },
+        {
+          "label": "Grippy sneaker",
+          "name": "adidas Samba OG, Core Black / Cloud White / Gum",
+          "href": "https://www.adidas.com/us/samba-og-shoes/B75807.html"
+        },
+        {
+          "label": "Grippy sneaker, alternate shop",
+          "name": "adidas Samba OG, Core Black, at Foot Locker (IG9031)",
+          "href": "https://www.footlocker.com/product/adidas-originals-samba-og-womens/IG9031.html"
+        },
+        {
+          "label": "Grippy sneaker, budget",
+          "name": "Target Universal Thread Spencer Fashion Sneakers, White",
+          "href": "https://www.target.com/p/women-s-spencer-fashion-sneakers-with-memory-foam-insole-universal-thread/-/A-92611409"
+        },
+        {
+          "label": "Metallic crossbody",
+          "name": "Nickel & Suede Verona Belt Bag, Silver",
+          "href": "https://nickelandsuede.com/products/verona-belt-bag-in-silver"
+        },
+        {
+          "label": "Metallic crossbody, budget",
+          "name": "Old Navy Small Metallic Bucket Bag, Silver",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11834890020000"
+        },
+        {
+          "label": "Metallic crossbody, casual",
+          "name": "Old Navy Active Puffer Crossbody, Silver",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11834770420000"
+        }
+      ]
     },
     {
       "slug": "mall-run",
       "title": "Mall run",
       "sketch": "graphic_sweatshirt.svg",
       "alt": "Quirky holiday sweatshirt sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Quirky holiday sweatshirt",
+          "name": "Old Navy SoComfy Oversized Raglan Sweatshirt, Amaryllis",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=910709042"
+        },
+        {
+          "label": "Comfy sneakers",
+          "name": "adidas Samba OG, Cloud White / Core Black / Gum",
+          "href": "https://www.adidas.com/us/samba-og-shoes/B75806.html"
+        },
+        {
+          "label": "Comfy sneakers, alternate shop",
+          "name": "adidas Samba OG, Cloud White, at Foot Locker (IG9030)",
+          "href": "https://www.footlocker.com/product/adidas-originals-samba-og-womens/IG9030.html"
+        },
+        {
+          "label": "Comfy sneakers, budget",
+          "name": "Target Universal Thread Spencer Fashion Sneakers, White",
+          "href": "https://www.target.com/p/women-s-spencer-fashion-sneakers-with-memory-foam-insole-universal-thread/-/A-92611409"
+        },
+        {
+          "label": "Burgundy crossbody",
+          "name": "Quince Premium Calfskin Leather Gemma Crossbody, Burgundy",
+          "href": "https://www.quince.com/women/leather/leather-crossbody-bag?color=burgundy"
+        },
+        {
+          "label": "Burgundy crossbody, black alternate",
+          "name": "Quince Premium Calfskin Leather Gemma Crossbody, Black",
+          "href": "https://www.quince.com/women/leather/leather-crossbody-bag?color=black"
+        },
+        {
+          "label": "Burgundy crossbody, budget",
+          "name": "Old Navy Convertible Carrie Crossbody Bag, Reddy Or Not",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=806191072"
+        }
+      ]
     },
     {
       "slug": "corporate-nye",
@@ -34,7 +303,68 @@
       "card_title": "Corporate / NYE",
       "sketch": "satin_maxi.svg",
       "alt": "Satin maxi sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Sparkle crew sweater",
+          "name": "Old Navy Oversized Shine Crew-Neck, Rose Dawn",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258022"
+        },
+        {
+          "label": "Sparkle crew sweater, black alternate",
+          "name": "Old Navy Oversized Shine Crew-Neck, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258032"
+        },
+        {
+          "label": "Sparkle crew sweater, Silver Shine",
+          "name": "Old Navy Oversized Shine Crew-Neck, Silver Shine (skip next to the pewter maxi)",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=1182258002"
+        },
+        {
+          "label": "Pewter satin maxi",
+          "name": "Old Navy Satin Maxi, Shooting Star (pewter)",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690220004"
+        },
+        {
+          "label": "Pewter satin maxi, warm red alternate",
+          "name": "Old Navy Satin Maxi, Emberglow",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690320004"
+        },
+        {
+          "label": "Pewter satin maxi, black alternate",
+          "name": "Old Navy Satin Maxi, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=9111690120004"
+        },
+        {
+          "label": "Black bow slingback flats",
+          "name": "Target BERNESS Point-Toe Slingback Flats with Oversize Bow, Black",
+          "href": "https://www.target.com/p/berness-women-s-cinnamon-point-toe-slingback-flats-with-oversize-bow-black-7/-/A-1004069462"
+        },
+        {
+          "label": "Evening clutch, faux fur",
+          "name": "ASOS DESIGN Faux Fur Astrakhan Large Frame Clutch, Black",
+          "href": "https://www.asos.com/us/asos-design/asos-design-faux-fur-astrakhan-large-frame-clutch-bag-in-black/prd/210993959"
+        },
+        {
+          "label": "Evening clutch, faux fur alternate",
+          "name": "Macy's Sunwin Sophia Faux Fur Clutch, Midnight",
+          "href": "https://www.macys.com/shop/product/sunwin-sophia-evening-small-clutch-handbag?ID=27804483&swatchColor=Midnight"
+        },
+        {
+          "label": "Evening clutch, budget, not fur",
+          "name": "Old Navy x Altuzarra Vegan Leather Drawstring Baguette Bag, Black Jack",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=11844580020000"
+        },
+        {
+          "label": "Evening clutch, light faux fur",
+          "name": "Target A New Day Faux Fur Asymmetrical Kiss Lock Clutch, Cream",
+          "href": "https://www.target.com/p/faux-fur-asymmetrical-kiss-lock-clutch-a-new-day-8482-cream/-/A-1009864035"
+        },
+        {
+          "label": "Evening clutch, sleek black",
+          "name": "Target A New Day Faux Suede Asymmetrical Kiss Lock Clutch, Black",
+          "href": "https://www.target.com/p/faux-suede-asymmetrical-kiss-lock-clutch-a-new-day-8482-black/-/A-95098086"
+        }
+      ]
     },
     {
       "slug": "date-night",
@@ -53,9 +383,51 @@
       "slug": "other",
       "title": "Other",
       "blurb": "Staples, fun finds and similar pieces that are not full outfits.",
+      "shop_heading": "Shop these finds",
       "sketch": "tee.svg",
       "alt": "Crew tee sketch",
-      "links": []
+      "links": [
+        {
+          "label": "Velour track suit, Costco",
+          "name": "Costco Felina Velour Track Suit, Lyons Blue (membership required)",
+          "href": "https://www.costco.com/p/-/felina-womens-velour-track-suit/4000420974"
+        },
+        {
+          "label": "Blue fleece half-zip",
+          "name": "Old Navy Dynamic Fleece Half-Zip Hoodie, Periblue",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=784416162"
+        },
+        {
+          "label": "Blue fleece wide-leg sweatpants",
+          "name": "Old Navy Extra High-Waisted Dynamic Fleece Wide-Leg Sweatpants, Periblue",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=903691062"
+        },
+        {
+          "label": "Ivory fleece half-zip",
+          "name": "Old Navy Dynamic Fleece Half-Zip Hoodie, Magnolia",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=784416062"
+        },
+        {
+          "label": "Ivory fleece wide-leg sweatpants",
+          "name": "Old Navy Dynamic Fleece Wide-Leg Sweatpants, Magnolia",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=903691052"
+        },
+        {
+          "label": "Blue lounge set, budget",
+          "name": "Sweetyweee 2-Piece Fleece-Lined Crewneck and Wide-Leg Lounge Sweatsuit, Haze Blue",
+          "href": "https://www.amazon.com/dp/B0FPCR89Q4"
+        },
+        {
+          "label": "Blue lounge set, lighter",
+          "name": "Ekouaer 2-Piece Lounge Set, Blue",
+          "href": "https://www.amazon.com/dp/B0H6WTNTG1"
+        },
+        {
+          "label": "Knit jersey pajama set",
+          "name": "Old Navy Sunday Sleep Knit Jersey Pant Set, Arctic Depth",
+          "href": "https://oldnavy.gap.com/browse/product.do?pid=422082312"
+        }
+      ]
     }
   ]
 }

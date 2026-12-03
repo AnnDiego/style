@@ -298,6 +298,12 @@ a.look-tile:hover {
 }
 .nudge { font-size: 0.95rem; color: var(--ink); margin: 0; text-align: center; }
 .nudge a { font-weight: 650; }
+.shop-note {
+  font-size: 0.92rem;
+  color: var(--soft);
+  margin: 0.85rem 0 0;
+  text-align: center;
+}
 
 /* footer */
 footer {
