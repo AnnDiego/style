@@ -29,10 +29,16 @@ def header(active: str | None = None, prefix: str = "") -> str:
     team = f"{BASE}/#team"
     capsule = f"{BASE}/#capsule"
     shop = f"{BASE}/#shop"
+    getting_started = f"{BASE}/getting-started/"
+    meta_muse = f"{BASE}/meta-muse/"
+    gs_current = ' aria-current="page"' if active == "getting-started" else ""
+    mm_current = ' aria-current="page"' if active == "meta-muse" else ""
     return f"""  <header class="top">
     <div class="top-inner">
       <a class="brand" href="{brand_href}">AnnDiegoStyle <span>style</span></a>
       <nav>
+        <a href="{getting_started}"{gs_current}>Getting Started</a>
+        <a href="{meta_muse}"{mm_current}>Meta's Muse</a>
         <a href="{team}">Style Team</a>
         <a href="{capsule}">Capsule</a>
         <a href="{shop}">Shop</a>
@@ -62,7 +68,7 @@ def head(title: str, extra: str = "") -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>{esc(title)}</title>
-  <link rel="stylesheet" href="{BASE}/style.css?v=4">
+  <link rel="stylesheet" href="{BASE}/style.css?v=5">
 {extra}</head>
 """
 
@@ -151,6 +157,7 @@ def write_home() -> None:
       </div>
       <p class="lede">Capsules, free style bots, and shoppable boards. Start with what is already in the closet, then shop only the real gaps.</p>
       <p>AnnDiegoStyle (<a href="https://www.instagram.com/anndiegostyle/">@anndiegostyle</a>) is the Instagram face.</p>
+      <p class="start-links"><span class="sl">New here? <a href="{BASE}/getting-started/">Getting Started</a></span> <span class="sl">Using Meta's Muse? <a href="{BASE}/meta-muse/">How to adapt the system</a></span></p>
     </section>
 
     <section id="team" class="wrap">
@@ -250,11 +257,183 @@ def write_look_page(look: dict) -> None:
     (page_dir / "index.html").write_text(html, encoding="utf-8")
 
 
+
+GUIDE_PAGES = [
+    {
+        "slug": "getting-started",
+        "title": "Getting Started — AnnDiegoStyle",
+        "eyebrow": "quick start",
+        "h1": "Getting started with your Style Team",
+        "body": """    <p class="pointer">Using Meta's Muse instead of Grok Bot? <a href="{BASE}/meta-muse/">Start here</a>.</p>
+
+    <div class="guide">
+      <p class="lede-left">Your Style Team is two free Grok Bots: Zoe, your personal stylist, and Muse, your closet curator.</p>
+
+      <div class="team-grid">
+        <article class="card">
+          <span class="role">Zoe</span>
+          <h3>Personal Stylist</h3>
+          <p>Zoe dresses you from what you already own. Zoe builds a morning outfit board from your calendar and local weather, and adds an evening outfit when you have evening plans. Zoe never shops.</p>
+        </article>
+        <article class="card">
+          <span class="role">Muse</span>
+          <h3>Closet Curator</h3>
+          <p>Muse hunts only the real gaps, the pieces you don't own yet, in your sizes, and checks stock.</p>
+        </article>
+      </div>
+
+      <h2>Four steps to start</h2>
+      <div class="rule"></div>
+      <ol class="steps">
+        <li>
+          <h3>Get the capsule</h3>
+          <p><a href="{BASE}/#capsule">Download the Holiday 2026 Capsule</a> from the Style System hub. The PDF is for reading; the .md file (holiday-2026-capsule.md) is the working brief.</p>
+        </li>
+        <li>
+          <h3>Meet the bots</h3>
+          <p>Attach holiday-2026-capsule.md to Zoe's chat and tell Zoe to use it as your Holiday 2026 Capsule brief. Using the Muse bot only? Hand Muse the same file as a shopping brief, with your sizes, palette and budget.</p>
+        </li>
+        <li>
+          <h3>Tell them about you</h3>
+          <p>Sizes, palette lean (red-forward, or the green alternative), budget, preferred stores, and your home zip code for weather. On first chat, each bot walks you through a short setup, so this is just the short version.</p>
+        </li>
+        <li>
+          <h3>Show Zoe your closet</h3>
+          <p>For each piece, send one of these: a flat-lay photo of the item, a product link (Zoe picks up the photo from the page), or a screen grab. Staples like a black tee just need telling.</p>
+        </li>
+      </ol>
+
+      <h2>What arrives each morning</h2>
+      <div class="rule"></div>
+      <p>A themed board: the theme name, the weather, your own pieces, and an evening outfit when you have evening plans. The example boards in the capsule PDF are real boards Zoe made.</p>
+
+      <h2>Retiring a piece</h2>
+      <div class="rule"></div>
+      <p>When something gets too big, worn, or stained, tell Muse. Muse finds a replacement in your size, and Zoe re-styles around it. That's the ongoing curation that keeps the team useful after the capsule.</p>
+
+      <div class="promise">
+        <p class="eyebrow">one promise</p>
+        <p>Muse only adds anything to a cart or checks out after you OK the exact item, size and price. Reply like, maybe, or pass to each suggestion, and Muse learns your taste.</p>
+      </div>
+
+      <p class="next-link">Using Meta's Muse? <a href="{BASE}/meta-muse/">How to adapt the system to work with Meta's Muse</a></p>
+    </div>
+""",
+    },
+    {
+        "slug": "meta-muse",
+        "title": "Using Meta's Muse — AnnDiegoStyle",
+        "eyebrow": "without Grok Bot",
+        "h1": "How to adapt the system<br>to work with Meta's Muse",
+        "body": """    <p class="pointer">Using Zoe and Muse on Grok Bot? See <a href="{BASE}/getting-started/">Getting Started</a>.</p>
+
+    <div class="guide">
+      <p class="lede-left">The Style System was built around two Grok Bots: Zoe, the personal stylist, and Muse, the closet curator. Meta's Muse can play both roles, but it's one assistant, not two bots, so a few things work differently. This page is the guide for running the capsule with Meta's Muse.</p>
+      <p class="name-note"><strong>Two different Muses:</strong> on this site, "Muse" is the closet-curator Grok Bot. "Meta's Muse" is Meta's assistant. They're not the same.</p>
+
+      <h2>The two hats</h2>
+      <div class="rule"></div>
+      <div class="team-grid">
+        <article class="card">
+          <span class="role">Zoe's hat</span>
+          <h3>Stylist</h3>
+          <p>Builds the morning outfit board from your calendar and local weather, styling only from pieces you own. Zoe never shops. If there's an evening event, Zoe builds a day outfit and an evening outfit.</p>
+        </article>
+        <article class="card">
+          <span class="role">Muse's hat</span>
+          <h3>Closet curator</h3>
+          <p>Takes the gaps Zoe finds and hunts replacements. Muse asks for your preferred stores, sizes, preferences and budget first, learns from your like, maybe and pass notes, and only adds to a cart or checks out after you OK the exact item, size and price.</p>
+        </article>
+      </div>
+      <p class="after-grid">With Meta's Muse, one assistant wears both hats. Ask Meta's Muse to say which hat is on when it switches.</p>
+
+      <h2>Getting started with Meta's Muse</h2>
+      <div class="rule"></div>
+      <ol class="steps">
+        <li>
+          <h3>Send the capsule and a few starter pieces</h3>
+          <p><a href="{BASE}/#capsule">Download the Holiday 2026 Capsule</a> and send Meta's Muse the .md or the PDF. For each closet piece, send a flat-lay photo, a product link (Meta's Muse picks up the photo from the page), or a screen grab. Staples, like a black tee, can just be named.</p>
+        </li>
+        <li>
+          <h3>Answer the intake, once</h3>
+          <p>Preferred stores, sizes, preferences and budget. Meta's Muse asks before hunting.</p>
+        </li>
+        <li>
+          <h3>Each morning, say what's on</h3>
+          <p>The morning board is built from your calendar and the weather. If Meta's Muse has calendar access, say so; otherwise just tell Meta's Muse in chat. You get a board, and any gaps go to Meta's Muse with the shopping hat on.</p>
+        </li>
+        <li>
+          <h3>Retire pieces as they wear out</h3>
+          <p>When a piece gets too big, worn, or stained, tell Meta's Muse, and Meta's Muse finds a replacement in your size.</p>
+        </li>
+      </ol>
+
+      <h2>How the boards work</h2>
+      <div class="rule"></div>
+      <ul class="plain-list">
+        <li><strong>Board titles:</strong> Muse titles each board with the capsule and the theme, with no date, for example "Holiday Capsule · Tree Shopping". The theme can be broader, like "Casual family", which Muse can apply to occasions such as tree shopping, cookie baking or a mall outing.</li>
+        <li><strong>Five tiles</strong> (three on top, two on the bottom) with photos of your own items only, never stock photos. A piece with no photo yet shows as a labeled tile.</li>
+        <li><strong>One loud thing per look;</strong> the rest stays quiet. The capsule's styling rules apply as written.</li>
+        <li>The board is built from what Meta's Muse has on record. The more pieces logged, the more the boards vary.</li>
+      </ul>
+
+      <h2>What carries over, and what doesn't</h2>
+      <div class="rule"></div>
+      <div class="team-grid">
+        <article class="card">
+          <span class="role">carries over</span>
+          <p>The capsule occasions, palette and styling rules, the approval rule, and retirements.</p>
+        </article>
+        <article class="card">
+          <span class="role">doesn't carry over 1:1</span>
+          <p>Zoe's and Muse's Grok Bot templates: their prompts and skills. Until those are included in the capsule download, the capsule .md, plus your corrections, is the working brief. Meta's Muse gets most of it right, but can misread things, so correct anything that drifts.</p>
+        </article>
+      </div>
+
+      <div class="promise">
+        <p class="eyebrow">the approval rule</p>
+        <p>Meta's Muse only adds to a cart or checks out after you OK the exact item, size and price.</p>
+      </div>
+
+      <p class="disclaimer">This is an independent guide from AnnDiegoStyle. It isn't affiliated with or endorsed by Meta or xAI.</p>
+    </div>
+""",
+    },
+]
+
+
+def write_guide_page(page: dict) -> None:
+    slug = page["slug"]
+    page_dir = ROOT / slug
+    page_dir.mkdir(exist_ok=True)
+    body = page["body"].replace("{BASE}", BASE)
+    html = f"""{head(page["title"])}<body class="subpage">
+{header(active=slug)}
+
+  <main class="wrap guide-page">
+    <p class="back"><a href="{BASE}/">Back to Style</a></p>
+    <div class="guide-head">
+      <p class="eyebrow">{page["eyebrow"]}</p>
+      <h1>{page["h1"]}</h1>
+      <div class="rule"></div>
+    </div>
+{body.rstrip()}
+  </main>
+
+{footer()}
+</body>
+</html>
+"""
+    (page_dir / "index.html").write_text(html, encoding="utf-8")
+
+
 def main() -> None:
     write_home()
     for look in LOOKS:
         write_look_page(look)
-    print(f"Wrote home and {len(LOOKS)} look pages.")
+    for page in GUIDE_PAGES:
+        write_guide_page(page)
+    print(f"Wrote home, {len(LOOKS)} look pages and {len(GUIDE_PAGES)} guide pages.")
 
 
 if __name__ == "__main__":

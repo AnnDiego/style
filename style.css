@@ -358,3 +358,112 @@ footer .url a { color: var(--soft); border-color: rgba(138, 122, 112, 0.4); }
   .looks { gap: 0.65rem; }
   .sketch-wrap { width: 5.2rem; height: 5.2rem; }
 }
+
+/* start links in hero */
+.start-links {
+  margin: 1rem 0 0;
+  font-family: "Display", serif;
+  font-style: italic;
+  font-size: 1.2rem;
+}
+.start-links .sl { display: inline-block; padding: 0 0.7rem; }
+.start-links .sl + .sl::before { content: "·"; color: var(--soft); margin-right: 0.9rem; }
+.top nav a[aria-current="page"] { color: var(--red); }
+
+/* guide pages (Getting Started, Meta's Muse) */
+.guide-page { padding: 1.6rem 0 2.6rem; }
+.guide-head { text-align: center; margin-bottom: 1rem; }
+.guide-head h1 {
+  font-size: clamp(2.1rem, 5.5vw, 3rem);
+  font-weight: 500;
+  line-height: 1.02;
+  margin: 0.1rem 0 0.5rem;
+}
+.guide-head .rule, .guide h2 + .rule { margin-left: auto; margin-right: auto; }
+.guide { max-width: 44rem; margin: 0 auto; }
+.guide h2 { font-size: 1.9rem; margin-top: 2rem; text-align: center; }
+.pointer {
+  max-width: 44rem;
+  margin: 0 auto 1.3rem;
+  padding: 0.6rem 1rem 0.65rem;
+  text-align: center;
+  border: 1.2px dashed var(--burg);
+  border-radius: 10px 4px 12px 6px;
+  background: rgba(243, 207, 214, 0.32);
+  font-family: "Display", serif;
+  font-style: italic;
+  font-size: 1.2rem;
+}
+.lede-left {
+  font-family: "Display", serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+.name-note {
+  font-size: 0.98rem;
+  border-left: 3px solid var(--pink);
+  padding: 0.15rem 0 0.15rem 0.8rem;
+  margin: 0.9rem 0 0;
+}
+.guide .team-grid { margin-top: 0.9rem; }
+.after-grid { margin-top: 0.9rem; }
+ol.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+}
+ol.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 0.1rem 0 0.4rem 3rem;
+  margin: 0 0 0.6rem;
+}
+ol.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Hand", cursive;
+  font-size: 1.45rem;
+  color: var(--red);
+  border: 1.2px solid var(--ink);
+  border-radius: 48% 52% 50% 50% / 52% 48% 52% 48%;
+  background: rgba(255, 255, 255, 0.4);
+}
+ol.steps li h3 { margin: 0.1rem 0 0.25rem; }
+.plain-list { margin: 0; padding-left: 1.2rem; }
+.plain-list li { margin: 0 0 0.5rem; }
+.plain-list li::marker { color: var(--red); }
+.promise {
+  margin: 2rem 0 0;
+  padding: 1rem 1.2rem 0.6rem;
+  border: 1.2px solid var(--ink);
+  border-radius: 10px 4px 14px 6px;
+  background: rgba(243, 207, 214, 0.32);
+  text-align: center;
+}
+.promise .eyebrow { margin-bottom: 0.1rem; }
+.next-link { margin-top: 1.6rem; text-align: center; }
+.disclaimer {
+  margin-top: 1.4rem;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--soft);
+}
+
+@media (max-width: 640px) {
+  ol.steps li { padding-left: 2.7rem; }
+  .top nav { gap: 0.35rem 0.8rem; }
+  .top nav a { font-size: 0.88rem; }
+  .start-links { font-size: 1.12rem; }
+  .start-links .sl { display: block; padding: 0.1rem 0; }
+  .start-links .sl + .sl::before { content: none; }
+  .guide-page { padding-top: 1.1rem; }
+}
