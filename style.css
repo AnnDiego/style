@@ -467,3 +467,29 @@ ol.steps li h3 { margin: 0.1rem 0 0.25rem; }
   .start-links .sl + .sl::before { content: none; }
   .guide-page { padding-top: 1.1rem; }
 }
+
+
+/* jump start 2027 capsule */
+.download.has-cover { grid-template-columns: auto 1fr auto; }
+.capsule-cover {
+  width: 132px;
+  height: auto;
+  display: block;
+  border: 1.2px solid var(--ink);
+  border-radius: 4px 8px 5px 9px;
+  box-shadow: 2px 2px 0 rgba(43, 35, 32, 0.12);
+}
+.download.hilo { grid-template-columns: 1fr auto; align-items: start; }
+.hilo-preview {
+  width: 240px;
+  height: auto;
+  display: block;
+  border: 1.2px solid var(--ink);
+  border-radius: 4px 8px 5px 9px;
+  box-shadow: 2px 2px 0 rgba(43, 35, 32, 0.12);
+}
+@media (max-width: 640px) {
+  .download.has-cover, .download.hilo { grid-template-columns: 1fr; }
+  .capsule-cover { width: 150px; }
+  .hilo-preview { width: min(100%, 320px); }
+}
