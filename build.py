@@ -3,6 +3,8 @@
 
 To add a look later: add an entry to looks.json (and a sketch under
 img/sketches/ if needed), then run `python3 build.py` and commit.
+Jump Start 2027 shop pages live under jump-start-2027/ and are driven by
+jump-start-2027.json.
 """
 from __future__ import annotations
 
@@ -12,6 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 BASE = "/style"
 LOOKS = json.loads((ROOT / "looks.json").read_text(encoding="utf-8"))["looks"]
+JUMP = json.loads((ROOT / "jump-start-2027.json").read_text(encoding="utf-8"))
+JUMP_BASE = f"{BASE}/jump-start-2027"
 
 
 def esc(text: str) -> str:
@@ -224,6 +228,21 @@ def write_home() -> None:
     </section>
 
     <section id="shop" class="wrap">
+      <div class="shop-head">
+        <h2>Shop the Jump Start 2027 Capsule</h2>
+        <div class="rule"></div>
+        <div class="swatches" aria-label="Jump Start 2027 palette">
+{jump_swatches()}
+        </div>
+        <p class="section-intro">Open a look to see the shop links.</p>
+      </div>
+
+      <div class="looks">
+{jump_tiles()}
+      </div>
+    </section>
+
+    <section id="shop-holiday" class="wrap">
       <div class="shop-head">
         <h2>Shop the Holiday Capsule</h2>
         <div class="rule"></div>
@@ -454,13 +473,90 @@ def write_guide_page(page: dict) -> None:
     (page_dir / "index.html").write_text(html, encoding="utf-8")
 
 
+def jump_swatches() -> str:
+    return "\n".join(
+        f'          <div class="sw"><div class="chip" style="background:{esc(c["color"])}"></div>'
+        f'<div class="sw-l">{esc(c["name"])}</div></div>'
+        for c in JUMP["palette"]
+    )
+
+
+def jump_tiles() -> str:
+    tiles = []
+    for page in JUMP["pages"]:
+        tiles.append(
+            f"""        <a class="look-tile" href="{JUMP_BASE}/{page['slug']}/">
+          <div class="sketch-wrap">
+            <img src="{BASE}/img/sketches/{esc(page['sketch'])}" alt="{esc(page.get('alt') or '')}">
+          </div>
+          <h3>{esc(page.get('card_title') or page['title'])}</h3>
+        </a>"""
+        )
+    return "\n\n".join(tiles)
+
+
+def jump_notes(notes: list[str]) -> str:
+    return "".join(f'      <p class="shop-note">{esc(n)}</p>\n' for n in notes)
+
+
+def write_jump_page(page: dict) -> None:
+    page_dir = ROOT / "jump-start-2027" / page["slug"]
+    page_dir.mkdir(parents=True, exist_ok=True)
+    blurbs = ""
+    if page.get("blurb"):
+        blurbs += f'      <p class="look-blurb">{esc(page["blurb"])}</p>\n'
+    for note in page.get("notes_top") or []:
+        blurbs += f'      <p class="look-blurb">{esc(note)}</p>\n'
+    items = []
+    for key in page["items"]:
+        link = JUMP["items"][key]
+        items.append(
+            f"""          <li>
+            <span class="shop-label">{esc(link['label'])}</span>
+            <a href="{esc(link['href'])}">{esc(link['name'])}</a>
+          </li>"""
+        )
+    coming = ""
+    if page.get("coming"):
+        coming = f'      <p class="coming">{esc(page["coming"])}</p>\n'
+    html = f"""{head(f"{page['title']} — Jump Start 2027 — AnnDiegoStyle")}<body class="subpage">
+{header()}
+
+  <main class="wrap look-page">
+    <p class="back"><a href="{BASE}/">Back to Style</a></p>
+    <div class="look-hero">
+      <div class="sketch-wrap">
+        <img src="{BASE}/img/sketches/{esc(page['sketch'])}" alt="{esc(page.get('alt') or '')}">
+      </div>
+      <h1>{esc(page['title'])}</h1>
+{blurbs.rstrip()}
+    </div>
+      <p class="shop-this">Shop this look</p>
+      <ul class="shop-list">
+{"\n".join(items)}
+      </ul>
+{coming}{jump_notes(page.get('notes') or [])}      <p class="shop-note">Prices and stock were checked Dec 25, 2026 and change with every sale.</p>
+  </main>
+
+{footer()}
+</body>
+</html>
+"""
+    (page_dir / "index.html").write_text(html, encoding="utf-8")
+
+
 def main() -> None:
     write_home()
     for look in LOOKS:
         write_look_page(look)
     for page in GUIDE_PAGES:
         write_guide_page(page)
-    print(f"Wrote home, {len(LOOKS)} look pages and {len(GUIDE_PAGES)} guide pages.")
+    for page in JUMP["pages"]:
+        write_jump_page(page)
+    print(
+        f"Wrote home, {len(LOOKS)} look pages, {len(GUIDE_PAGES)} guide pages "
+        f"and {len(JUMP['pages'])} Jump Start 2027 pages."
+    )
 
 
 if __name__ == "__main__":

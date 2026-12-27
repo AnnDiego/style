@@ -1,0 +1,317 @@
+{
+  "palette": [
+    {
+      "name": "dusk navy",
+      "color": "#2f4156"
+    },
+    {
+      "name": "light blue",
+      "color": "#89a8c4"
+    },
+    {
+      "name": "cream",
+      "color": "#f5f0e6"
+    },
+    {
+      "name": "black",
+      "color": "#1f1a1a"
+    },
+    {
+      "name": "white",
+      "color": "#fbf8f2"
+    }
+  ],
+  "items": {
+    "js01_budget": {
+      "label": "JS-01 Everyday black leggings, budget",
+      "name": "Old Navy Extra-High Waisted PowerSoft Boundless Full-Length Pocket Leggings, Black Jack · XS–4X · $39.99, $19.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=915522012"
+    },
+    "js01_high": {
+      "label": "JS-01 Everyday black leggings, higher-end",
+      "name": "Athleta Salutation Stash High Rise Legging, Black · XXS–3X + tall · $109.00",
+      "href": "https://athleta.gap.com/browse/product.do?pid=599749002"
+    },
+    "js04_budget": {
+      "label": "JS-04 Wide-leg or flare knit pants, budget",
+      "name": "Old Navy High-Waisted StudioSmooth Wide-Leg Pants, Dusk Navy · XS–4X (XS/S were out) · $49.99, $24.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=806320022"
+    },
+    "js04_flare": {
+      "label": "JS-04 Wide-leg or flare knit pants, budget flare",
+      "name": "Old Navy High-Waisted Crossover StudioSmooth Flare Leggings, Dusk Navy · XS–4X · $46.99, $23.49 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1183293042"
+    },
+    "js04_high": {
+      "label": "JS-04 Wide-leg or flare knit pants, higher-end",
+      "name": "Athleta Form Knit Wide Leg Pant, Black · XXS–3X · $119.00",
+      "href": "https://athleta.gap.com/browse/product.do?pid=1179342002"
+    },
+    "js05_budget": {
+      "label": "JS-05 Supportive sports bra, budget (medium support)",
+      "name": "Old Navy Medium Support PowerSoft Sports Bra, Red Berry · XS–4X · $29.99, $14.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=894141102"
+    },
+    "js05_high": {
+      "label": "JS-05 Supportive sports bra, higher-end (high impact, adjustable)",
+      "name": "SHEFIT Ultimate Sports Bra, Steady Grey · XS–6Luxe · $69.00",
+      "href": "https://shefit.com/products/ultimate-sports-bra-steady-grey"
+    },
+    "js05_cup": {
+      "label": "JS-05 Supportive sports bra, band + cup",
+      "name": "Glamorise High Impact Underwire Sports Bra #9066, Cafe · Band 34–46, cups B–H · $70.00",
+      "href": "https://glamorise.com/products/high-impact-underwire-sports-bra-cafe"
+    },
+    "js05_light": {
+      "label": "JS-05 Supportive sports bra, light support",
+      "name": "Old Navy Light Support StudioSmooth Twist-Front Sports Bra, Dusk Navy · XS–4X (M–3X in stock) · $29.99, $23.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=903768032"
+    },
+    "js07_white": {
+      "label": "JS-07 Long-sleeve layer, white long-sleeve crewneck tee",
+      "name": "J.Crew Factory Classic White Long-Sleeve Crewneck Tee, Classic fit · the tee featured in the capsule photo",
+      "href": "https://factory.jcrew.com/m/womens/categories/clothing/knits-and-tees/crewneck/MF982?display=standard&fit=Classic&colorProductCode=CW752&colorCode=WT0002"
+    },
+    "js08_budget": {
+      "label": "JS-08 Quarter-zip or half-zip pullover, budget",
+      "name": "Old Navy Bounce Fleece Half-Zip Pullover Sweatshirt, Oatmeal Heather · XS–4X · $49.99, $34.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=583079032"
+    },
+    "js08_high": {
+      "label": "JS-08 Quarter-zip or half-zip pullover, higher-end",
+      "name": "Athleta Forever Fleece 1/4 Zip Sweatshirt, Grey Heather · XXS–3X · $99.00, $49.50 promo",
+      "href": "https://athleta.gap.com/browse/product.do?pid=1177321022"
+    },
+    "js10_neutral": {
+      "label": "JS-10 Light vest or packable puffer, neutral staple",
+      "name": "Old Navy Water-Resistant Puffer Vest, Sea Salt · XS–4X (3X out) · $49.99, $19.99 sale",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=903173022"
+    },
+    "js10_print": {
+      "label": "JS-10 Light vest or packable puffer, print/pop",
+      "name": "Old Navy Core Puffer Vest, Blue Mosaic · XS–4X (XS–L in stock) · $49.99, $19.99 sale",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=903683012"
+    },
+    "js10_high": {
+      "label": "JS-10 Light vest or packable puffer, higher-end",
+      "name": "Columbia Heavenly II Vest, Black · Regular XS–2XL · $120.00",
+      "href": "https://www.zappos.com/product/9962169/color/3"
+    },
+    "js10_plus": {
+      "label": "JS-10 Light vest or packable puffer, higher-end, plus",
+      "name": "Columbia Plus Size Heavenly II Vest, Black · 1X–3X · $120.00",
+      "href": "https://www.zappos.com/product/9961812/color/3"
+    },
+    "js11_budget": {
+      "label": "JS-11 Training or walking sneakers, budget, wide",
+      "name": "Skechers Summits - Radiant Flow, Black · Medium 5–10; Wide 8–10 · $62.00, $50.00 at Zappos",
+      "href": "https://www.zappos.com/product/10008840/color/3"
+    },
+    "js11_mid": {
+      "label": "JS-11 Training or walking sneakers, mid, wide",
+      "name": "Ryka Devotion X Walking Shoes, Academy Blue · Medium + Wide · $79.99",
+      "href": "https://www.zappos.com/product/9857688/color/1143409"
+    },
+    "js11_high": {
+      "label": "JS-11 Training or walking sneakers, higher-end, wide",
+      "name": "Brooks Ghost 18, White/Black/Rose Gold · Narrow to X-Wide · $149.95",
+      "href": "https://www.zappos.com/product/10041250/color/1081251"
+    },
+    "js16_jacket_dn": {
+      "label": "JS-16 Matching set, lo / budget track set, jacket",
+      "name": "Old Navy Dynamic Fleece Full-Zip Track Jacket, Dusk Navy · XS–4X; petite/tall · $49.99",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1184692022"
+    },
+    "js16_pants_dn": {
+      "label": "JS-16 Matching set, lo / budget track set, pants",
+      "name": "Old Navy Dynamic Fleece Track Pants, Dusk Navy · Regular XS–4X · $49.99",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1184697022"
+    },
+    "js16_vuori_top": {
+      "label": "JS-16 Matching set, hi / splurge, top",
+      "name": "Vuori Women's Halo Modern Pullover Hoodie, Blue Coast Heather · XXS–XXL (no 2X–4X plus run) · $110.00",
+      "href": "https://vuoriclothing.com/products/womens-halo-modern-pullover-hoodie-blue-coast-heather"
+    },
+    "js16_vuori_bottom": {
+      "label": "JS-16 Matching set, hi / splurge, bottom",
+      "name": "Vuori Women's Performance Jogger (Regular inseam), Blue Coast Heather · XXS–XXL (no 2X–4X plus run) · $110.00",
+      "href": "https://vuoriclothing.com/products/womens-performance-jogger-blue-coast-heather"
+    },
+    "js16_jacket_bk": {
+      "label": "JS-16 Matching set, classic alt, jacket",
+      "name": "Old Navy Dynamic Fleece Full-Zip Track Jacket, Black Jack · XS–4X · $49.99",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1184692002"
+    },
+    "js16_pants_bk": {
+      "label": "JS-16 Matching set, classic alt, pants",
+      "name": "Old Navy Dynamic Fleece Track Pants, Black Jack · XS–4X · $49.99",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1184697002"
+    },
+    "js16_ivory_top": {
+      "label": "JS-16 Matching set, ivory set, top",
+      "name": "Old Navy Dynamic Fleece Half-Zip Hoodie Sweatshirt, Magnolia · XS–4X (XS out) · $49.99, $39.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=784416062"
+    },
+    "js16_ivory_bottom": {
+      "label": "JS-16 Matching set, ivory set, bottom",
+      "name": "Old Navy Extra High-Waisted Dynamic Fleece Wide-Leg Sweatpants, Magnolia · XS–4X (M–2X in stock) · $44.99, $31.49 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=903691052"
+    },
+    "js16_ekouaer": {
+      "label": "JS-16 Matching set, lighter blue set",
+      "name": "Ekouaer 2 Piece Lounge Set, Blue (crewneck + wide-leg pants) · XS–XXL · about $34–$44 by size",
+      "href": "https://www.amazon.com/dp/B0H6WTNTG1"
+    }
+  },
+  "pages": [
+    {
+      "slug": "hero-pieces",
+      "title": "Hero pieces",
+      "sketch": "js_quarter_zip.svg",
+      "alt": "Quarter-zip pullover sketch",
+      "blurb": "The hero slots the Jump Start 2027 Capsule is built around: black leggings, wide-leg or flare knit pants, a supportive sports bra, a half-zip pullover, and training or walking sneakers.",
+      "items": [
+        "js01_budget",
+        "js01_high",
+        "js04_budget",
+        "js04_flare",
+        "js04_high",
+        "js05_budget",
+        "js05_high",
+        "js05_cup",
+        "js05_light",
+        "js08_budget",
+        "js08_high",
+        "js11_budget",
+        "js11_mid",
+        "js11_high"
+      ],
+      "notes": [
+        "Fit notes: the JS-05 budget pick is medium support. The light-support twist-front bra is a cute, widely available option that sits alongside the medium and high-support picks rather than replacing them. For JS-11, get fitted in-store if you can, and check wide widths if needed."
+      ]
+    },
+    {
+      "slug": "gym",
+      "title": "Gym",
+      "sketch": "js_sports_bra.svg",
+      "alt": "Sports bra sketch",
+      "blurb": "JS-01 black leggings + JS-05 sports bra + JS-06 workout tee or tank + JS-11 training sneakers.",
+      "notes_top": [
+        "Add the JS-09 zip hoodie or athletic jacket for cool warm-ups, and carry JS-14 water bottle and JS-15 hair and sweat kit."
+      ],
+      "items": [
+        "js01_budget",
+        "js01_high",
+        "js05_budget",
+        "js05_high",
+        "js05_cup",
+        "js05_light",
+        "js11_budget",
+        "js11_mid",
+        "js11_high"
+      ],
+      "notes": [
+        "Fit notes: the JS-05 budget pick is medium support. The light-support twist-front bra sits alongside the medium and high-support picks rather than replacing them. For JS-11, get fitted in-store if you can, and check wide widths if needed."
+      ]
+    },
+    {
+      "slug": "errands",
+      "title": "Errands",
+      "sketch": "js_wide_knit.svg",
+      "alt": "Wide-leg knit pants sketch",
+      "blurb": "JS-04 wide-leg or flare knit pants + JS-08 quarter-zip or polished crewneck + JS-12 clean everyday sneakers + JS-13 hands-free bag.",
+      "notes_top": [
+        "Elevated, not sweats: a fluid knit bottom and a polished layer do the work. In cold weather, swap in the JS-16 matching set for a one-and-done outfit."
+      ],
+      "items": [
+        "js01_budget",
+        "js01_high",
+        "js04_budget",
+        "js04_flare",
+        "js04_high",
+        "js08_budget",
+        "js08_high",
+        "js10_neutral",
+        "js10_print",
+        "js10_high",
+        "js10_plus",
+        "js11_budget",
+        "js11_mid",
+        "js11_high"
+      ]
+    },
+    {
+      "slug": "coffee-walk",
+      "title": "Coffee walk",
+      "sketch": "js_puffer_vest.svg",
+      "alt": "Puffer vest sketch",
+      "blurb": "JS-02 color-pop leggings or JS-03 tapered joggers + JS-07 long-sleeve layer + JS-10 light vest + JS-11 or JS-12 sneakers + JS-13 hands-free bag.",
+      "notes_top": [
+        "Let the color-pop bottom be the cheerful note, and keep the layers quiet. Add JS-15 hair and sweat kit if the walk turns into a workout."
+      ],
+      "items": [
+        "js04_budget",
+        "js04_flare",
+        "js04_high",
+        "js07_white",
+        "js08_budget",
+        "js08_high",
+        "js10_neutral",
+        "js10_print",
+        "js10_high",
+        "js10_plus",
+        "js11_budget",
+        "js11_mid",
+        "js11_high"
+      ]
+    },
+    {
+      "slug": "matching-set",
+      "title": "Matching set",
+      "card_title": "Matching set",
+      "sketch": "js_lounge_set.svg",
+      "alt": "Matching lounge set sketch",
+      "blurb": "JS-16 Dusk Navy Dynamic Fleece track set (jacket + pants) + JS-12 crisp white knit slip-on sneakers.",
+      "notes_top": [
+        "The crisp white slip-ons pick up the white piping on the track set. An effortless look for travel, errands and weekend athleisure; add the JS-13 hands-free bag."
+      ],
+      "items": [
+        "js16_jacket_dn",
+        "js16_pants_dn",
+        "js16_vuori_top",
+        "js16_vuori_bottom",
+        "js16_jacket_bk",
+        "js16_pants_bk",
+        "js16_ivory_top",
+        "js16_ivory_bottom",
+        "js16_ekouaer",
+        "js11_budget",
+        "js11_mid",
+        "js11_high"
+      ],
+      "notes": [
+        "Track set: the Old Navy Dynamic Fleece track jacket and track pants run generous. The Dusk Navy blue mixes easily with navy leggings and jackets; Black Jack is the classic alternative.",
+        "Vuori Blue Coast Heather set (hi / splurge): $110.00 per piece, $220.00 for the complete set, regular price. Vuori runs XXS–XXL only, with no 2X–4X plus run. The Dusk Navy Old Navy track set ($49.99 per piece, XS–4X) is the budget (lo) pairing.",
+        "Magnolia ivory set: a complete set was available in M, L, XL, XXL and 2X; the pant was out in 3X and 4X. Ekouaer Blue set: a lighter, more jersey-like option, XS–XXL, with no plus run."
+      ]
+    },
+    {
+      "slug": "accessories-other",
+      "title": "Accessories & Other",
+      "sketch": "tee.svg",
+      "alt": "Crew tee sketch",
+      "blurb": "The clean white long-sleeve tee, optional vest layers, and the finishing extras.",
+      "items": [
+        "js07_white",
+        "js10_neutral",
+        "js10_print",
+        "js10_high",
+        "js10_plus"
+      ],
+      "coming": "Accessories coming soon: water bottle, hands-free bag, and trucker cap / hair items.",
+      "notes": [
+        "Columbia Heavenly II: regular and plus are separate listings; together they cover XS–3X. Outerwear clearance runs January–February, and plus ranges sell out first."
+      ]
+    }
+  ]
+}
