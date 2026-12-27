@@ -531,11 +531,11 @@ def write_jump_page(page: dict) -> None:
       <h1>{esc(page['title'])}</h1>
 {blurbs.rstrip()}
     </div>
-      <p class="shop-this">Shop this look</p>
+      <p class="shop-this">{esc(page.get('shop_heading') or 'Shop this look')}</p>
       <ul class="shop-list">
 {"\n".join(items)}
       </ul>
-{coming}{jump_notes(page.get('notes') or [])}      <p class="shop-note">Prices and stock were checked Dec 25, 2026 and change with every sale.</p>
+{coming}{jump_notes(page.get('notes') or [])}      <p class="shop-note">Prices and stock were checked {esc(page.get('checked') or 'Dec 25, 2026')} and change with every sale.</p>
   </main>
 
 {footer()}

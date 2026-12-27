@@ -161,6 +161,101 @@
       "label": "JS-16 Matching set, lighter blue set",
       "name": "Ekouaer 2 Piece Lounge Set, Blue (crewneck + wide-leg pants) · XS–XXL · about $34–$44 by size",
       "href": "https://www.amazon.com/dp/B0H6WTNTG1"
+    },
+    "js14_sm_blue": {
+      "label": "JS-14 Water bottle, lo",
+      "name": "Simple Modern Summit Water Bottle with Straw Lid, 30 oz, Blue Dune (dusty blue) · $24.99",
+      "href": "https://www.simplemodern.com/products/summit-2-water-bottle-with-straw-lid-30oz-57"
+    },
+    "js14_sm_cream": {
+      "label": "JS-14 Water bottle, lo, cream alternate",
+      "name": "Simple Modern Summit Water Bottle with Straw Lid, 30 oz, Cream · $24.99",
+      "href": "https://www.simplemodern.com/products/summit-2-water-bottle-with-straw-lid-30oz-65"
+    },
+    "js14_on": {
+      "label": "JS-14 Water bottle, lo, palette match, small",
+      "name": "Old Navy Sport Stainless Steel Water Bottle 12 oz, Dusk Navy · $19.99, $13.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=915957022"
+    },
+    "js14_stanley": {
+      "label": "JS-14 Water bottle, hi / popular",
+      "name": "Stanley IceFlow 2.0 Flip Straw Tumbler, 30 oz, Blue Sky (light blue) · $35.00",
+      "href": "https://www.zappos.com/product/10072012/color/14492"
+    },
+    "js13_on": {
+      "label": "JS-13 Hands-free bag, lo",
+      "name": "Old Navy Active Puffer Crossbody Bag, Navy · $39.99, $23.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=1183477022"
+    },
+    "js13_athleta": {
+      "label": "JS-13 Hands-free bag, mid alternate",
+      "name": "Athleta All About Large Crossbody Belt Bag, Oyster Grey · adjustable strap 34–45 in · $55.00",
+      "href": "https://athleta.gap.com/browse/product.do?pid=471319042"
+    },
+    "js13_baggallini": {
+      "label": "JS-13 Hands-free bag, hi",
+      "name": "Baggallini Pocket Belt Bag Waist Pack and Crossbody, French Navy Twill · 52 in adjustable crossbody strap · $100.00",
+      "href": "https://www.zappos.com/product/9974185/color/1087916"
+    },
+    "js15_on_cap": {
+      "label": "JS-15 Cap, lo",
+      "name": "Old Navy Sport Baseball Hat for Women, Beige (cream-leaning) · one size · $19.99, $11.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=911072022"
+    },
+    "js15_cotopaxi": {
+      "label": "JS-15 Cap, trucker",
+      "name": "Cotopaxi Vintage Trucker Hat, Deep Sea (navy front, cream mesh) · one size · $40.00, $20.00 sale",
+      "href": "https://www.zappos.com/product/9985870/color/8993"
+    },
+    "js15_nike": {
+      "label": "JS-15 Cap, navy baseball alternate",
+      "name": "Nike Dri-FIT Club Structured Swoosh Cap, Midnight Navy/White · SM/MD–LG/XL · $28.00",
+      "href": "https://www.zappos.com/product/10028563/color/117897"
+    },
+    "js15_claw": {
+      "label": "JS-15 Hair, claw clip",
+      "name": "Kitsch Black Arched Claw Clip, Large · $10.00",
+      "href": "https://www.mykitsch.com/products/recycled-plastic-large-arched-clip-black"
+    },
+    "js15_scrunchies": {
+      "label": "JS-15 Hair, scrunchies",
+      "name": "Kitsch Ruched Satin Scrunchies 5pc Set, Cream / Court Green / Navy Blue · $10.00",
+      "href": "https://www.mykitsch.com/products/ruched-satin-scrunchies-5pc-set-cream-court-green-navy-blue"
+    },
+    "js06_cloud": {
+      "label": "JS-06 Workout tee or tank, lo",
+      "name": "Old Navy CloudMotion T-Shirt, Cloud Cover (light heather grey) · XS–4X; petite/tall · $19.99, $10.00 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=848772022"
+    },
+    "js06_vintage": {
+      "label": "JS-06 Clean white everyday tee",
+      "name": "Old Navy Vintage Crew-Neck T-Shirt, White Lilies · XS–4X · $19.99",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=537384022"
+    },
+    "js06_athleta": {
+      "label": "JS-06 Workout tee or tank, hi, white",
+      "name": "Athleta Move With Ease Tee, Bright White · XXS–3X; petite/tall · $49.00",
+      "href": "https://athleta.gap.com/browse/product.do?pid=784677022"
+    },
+    "js02_on": {
+      "label": "JS-02 Color-pop leggings, lo",
+      "name": "Old Navy High-Waisted PowerSoft Full-Length Pocket Leggings, Dusk Navy · XS–4X; petite · $39.99, $27.99 promo",
+      "href": "https://oldnavy.gap.com/browse/product.do?pid=751138202"
+    },
+    "js02_athleta": {
+      "label": "JS-02 Color-pop leggings, hi",
+      "name": "Athleta Salutation Stash High Rise Legging, Navy · XXS–3X; petite/tall · $109.00",
+      "href": "https://athleta.gap.com/browse/product.do?pid=599749032"
+    },
+    "js12_keds": {
+      "label": "JS-12 Clean everyday sneakers, lo, wide",
+      "name": "Keds Champion Canvas Lace-Up, White Canvas · Medium + D-Wide + EE X-Wide, incl. 10 · $54.95",
+      "href": "https://www.zappos.com/product/7168495/color/720"
+    },
+    "js12_colehaan": {
+      "label": "JS-12 Clean everyday sneakers, hi, wide",
+      "name": "Cole Haan GrandPro Tennis, Optic White · Medium + C-Wide, incl. 10 · $139.95, $99.95 sale",
+      "href": "https://www.zappos.com/product/8765340/color/647756"
     }
   },
   "pages": [
@@ -191,6 +286,32 @@
       ]
     },
     {
+      "slug": "accessories",
+      "title": "Accessories",
+      "sketch": "js_bottle.svg",
+      "alt": "Water bottle sketch",
+      "blurb": "Water bottles, hands-free bags, and caps and hair items that finish the Jump Start 2027 looks.",
+      "items": [
+        "js14_sm_blue",
+        "js14_sm_cream",
+        "js14_on",
+        "js14_stanley",
+        "js13_on",
+        "js13_athleta",
+        "js13_baggallini",
+        "js15_on_cap",
+        "js15_cotopaxi",
+        "js15_nike",
+        "js15_claw",
+        "js15_scrunchies"
+      ],
+      "notes": [
+        "Strap notes: the Baggallini Pocket Belt Bag strap is 52 in, long enough for crossbody wear on plus sizes. The Athleta All About Large Crossbody Belt Bag strap adjusts from 34 to 45 in.",
+        "Wear your choice of logo cap and feel free to show a little of your own personality."
+      ],
+      "checked": "Dec 27, 2026"
+    },
+    {
       "slug": "gym",
       "title": "Gym",
       "sketch": "js_sports_bra.svg",
@@ -208,11 +329,20 @@
         "js05_light",
         "js11_budget",
         "js11_mid",
-        "js11_high"
+        "js11_high",
+        "js02_on",
+        "js02_athleta",
+        "js06_cloud",
+        "js06_athleta",
+        "js14_sm_blue",
+        "js14_sm_cream",
+        "js14_on",
+        "js14_stanley"
       ],
       "notes": [
         "Fit notes: the JS-05 budget pick is medium support. The light-support twist-front bra sits alongside the medium and high-support picks rather than replacing them. For JS-11, get fitted in-store if you can, and check wide widths if needed."
-      ]
+      ],
+      "checked": "Dec 25 and Dec 27, 2026"
     },
     {
       "slug": "errands",
@@ -237,8 +367,15 @@
         "js10_plus",
         "js11_budget",
         "js11_mid",
-        "js11_high"
-      ]
+        "js11_high",
+        "js06_vintage",
+        "js12_keds",
+        "js12_colehaan",
+        "js13_on",
+        "js13_athleta",
+        "js13_baggallini"
+      ],
+      "checked": "Dec 25 and Dec 27, 2026"
     },
     {
       "slug": "coffee-walk",
@@ -262,8 +399,20 @@
         "js10_plus",
         "js11_budget",
         "js11_mid",
-        "js11_high"
-      ]
+        "js11_high",
+        "js02_on",
+        "js02_athleta",
+        "js06_vintage",
+        "js06_athleta",
+        "js12_keds",
+        "js12_colehaan",
+        "js15_on_cap",
+        "js15_cotopaxi",
+        "js15_nike",
+        "js15_claw",
+        "js15_scrunchies"
+      ],
+      "checked": "Dec 25 and Dec 27, 2026"
     },
     {
       "slug": "matching-set",
@@ -287,31 +436,42 @@
         "js16_ekouaer",
         "js11_budget",
         "js11_mid",
-        "js11_high"
+        "js11_high",
+        "js12_keds",
+        "js12_colehaan"
       ],
       "notes": [
         "Track set: the Old Navy Dynamic Fleece track jacket and track pants run generous. The Dusk Navy blue mixes easily with navy leggings and jackets; Black Jack is the classic alternative.",
         "Vuori Blue Coast Heather set (hi / splurge): $110.00 per piece, $220.00 for the complete set, regular price. Vuori runs XXS–XXL only, with no 2X–4X plus run. The Dusk Navy Old Navy track set ($49.99 per piece, XS–4X) is the budget (lo) pairing.",
         "Magnolia ivory set: a complete set was available in M, L, XL, XXL and 2X; the pant was out in 3X and 4X. Ekouaer Blue set: a lighter, more jersey-like option, XS–XXL, with no plus run."
-      ]
+      ],
+      "checked": "Dec 25 and Dec 27, 2026"
     },
     {
-      "slug": "accessories-other",
-      "title": "Accessories & Other",
+      "slug": "other",
+      "title": "Other",
       "sketch": "tee.svg",
       "alt": "Crew tee sketch",
-      "blurb": "The clean white long-sleeve tee, optional vest layers, and the finishing extras.",
+      "blurb": "Core basics that fill out the looks: the clean white long-sleeve tee, workout and everyday tees, color-pop leggings, clean everyday sneakers, and optional vest layers.",
+      "shop_heading": "Shop these finds",
       "items": [
         "js07_white",
+        "js06_cloud",
+        "js06_vintage",
+        "js06_athleta",
+        "js02_on",
+        "js02_athleta",
+        "js12_keds",
+        "js12_colehaan",
         "js10_neutral",
         "js10_print",
         "js10_high",
         "js10_plus"
       ],
-      "coming": "Accessories coming soon: water bottle, hands-free bag, and trucker cap / hair items.",
       "notes": [
         "Columbia Heavenly II: regular and plus are separate listings; together they cover XS–3X. Outerwear clearance runs January–February, and plus ranges sell out first."
-      ]
+      ],
+      "checked": "Dec 25 and Dec 27, 2026"
     }
   ]
 }
